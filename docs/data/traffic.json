@@ -1,6 +1,6 @@
 {
  "owner": "ianrastall",
- "updated": "2026-12-05T14:23:44.204Z",
+ "updated": "2026-12-06T14:26:49.807Z",
  "repos": {
   "3-0-thursday-archive": {
    "private": false,
@@ -307,6 +307,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -609,6 +613,10 @@
     "2026-12-04": [
      5,
      4
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -919,6 +927,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -1221,6 +1233,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -1538,6 +1554,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -1838,6 +1858,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -2150,6 +2174,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -2452,6 +2480,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     27,
+     16
     ]
    },
    "referrers": [
@@ -2462,8 +2494,8 @@
     },
     {
      "referrer": "DuckDuckGo",
-     "count": 4,
-     "uniques": 3
+     "count": 2,
+     "uniques": 1
     },
     {
      "referrer": "Yahoo",
@@ -2475,8 +2507,8 @@
     {
      "path": "/ianrastall/audio-stretch",
      "title": "Overview",
-     "count": 10,
-     "uniques": 9
+     "count": 8,
+     "uniques": 7
     },
     {
      "path": "/ianrastall/audio-stretch/releases/tag/v0.3.0",
@@ -2803,6 +2835,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -3103,6 +3139,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -3415,6 +3455,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -3717,6 +3761,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -4027,6 +4075,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -4327,6 +4379,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -4639,6 +4695,10 @@
     "2026-12-04": [
      11,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -4941,6 +5001,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [
@@ -5230,6 +5294,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -5444,6 +5512,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     2,
+     2
     ]
    },
    "referrers": [],
@@ -5754,6 +5826,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -6056,6 +6132,10 @@
     "2026-12-04": [
      14,
      10
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -6366,6 +6446,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -6668,6 +6752,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     9,
+     9
     ]
    },
    "referrers": [],
@@ -6991,6 +7079,10 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -7293,14 +7385,13 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [
-    {
-     "referrer": "reddit.com",
-     "count": 2,
-     "uniques": 2
-    },
     {
      "referrer": "Google",
      "count": 1,
@@ -7310,26 +7401,25 @@
      "referrer": "github.com",
      "count": 1,
      "uniques": 1
+    },
+    {
+     "referrer": "reddit.com",
+     "count": 1,
+     "uniques": 1
     }
    ],
    "paths": [
     {
      "path": "/ianrastall/ccc-archive",
      "title": "Overview",
-     "count": 17,
-     "uniques": 9
+     "count": 9,
+     "uniques": 7
     },
     {
      "path": "/ianrastall/ccc-archive/tree/main/2026",
      "title": "/tree/main/2026",
-     "count": 7,
-     "uniques": 4
-    },
-    {
-     "path": "/ianrastall/ccc-archive/blob/main/2026/ccc_2026-01-02_25-rapid-semifinals.zip",
-     "title": "/blob/main/2026/ccc_2026-01-02_25-rapid-semifinals.zip",
      "count": 3,
-     "uniques": 3
+     "uniques": 2
     },
     {
      "path": "/ianrastall/ccc-archive/commit/e8ea9fe502f5e1a190659b23ffc6644a92bd647c",
@@ -7338,8 +7428,8 @@
      "uniques": 1
     },
     {
-     "path": "/ianrastall/ccc-archive/pulls",
-     "title": "/pulls",
+     "path": "/ianrastall/ccc-archive/blob/main/2026/ccc_2026-01-02_25-rapid-semifinals.zip",
+     "title": "/blob/main/2026/ccc_2026-01-02_25-rapid-semifinals.zip",
      "count": 2,
      "uniques": 2
     },
@@ -7362,14 +7452,20 @@
      "uniques": 1
     },
     {
-     "path": "/ianrastall/ccc-archive/actions",
-     "title": "/actions",
+     "path": "/ianrastall/ccc-archive/blob/main/2025/ccc_2025-12-18_v2-testing-leela-update.zip",
+     "title": "/blob/main/2025/ccc_2025-12-18_v2-testing-leela-update.zip",
      "count": 1,
      "uniques": 1
     },
     {
-     "path": "/ianrastall/ccc-archive/blob/main/2020/ccc_2020-01-04_12-0-houdini-vs-stoofvlees.zip",
-     "title": "/blob/main/2020/ccc_2020-01-04_12-0-houdini-vs-stoofvlees.zip",
+     "path": "/ianrastall/ccc-archive/blob/main/2025/ccc_2025-12-23_25-rapid-main.zip",
+     "title": "/blob/main/2025/ccc_2025-12-23_25-rapid-main.zip",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/ccc-archive/blob/main/events.txt",
+     "title": "/blob/main/events.txt",
      "count": 1,
      "uniques": 1
     }
@@ -7600,6 +7696,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "clones": {
@@ -7822,10 +7922,27 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     5,
+     4
     ]
    },
-   "referrers": [],
-   "paths": []
+   "referrers": [
+    {
+     "referrer": "Bing",
+     "count": 1,
+     "uniques": 1
+    }
+   ],
+   "paths": [
+    {
+     "path": "/ianrastall/chess-engine-compiler",
+     "title": "Overview",
+     "count": 1,
+     "uniques": 1
+    }
+   ]
   },
   "chesscom-crawler": {
    "private": false,
@@ -8060,6 +8177,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -8290,6 +8411,10 @@
     "2026-12-04": [
      8,
      8
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -8600,6 +8725,10 @@
     "2026-12-04": [
      8,
      4
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -8902,6 +9031,10 @@
     "2026-12-04": [
      23,
      9
+    ],
+    "2026-12-05": [
+     33,
+     16
     ]
    },
    "referrers": [
@@ -8921,12 +9054,6 @@
     {
      "path": "/ianrastall/chessnerd/blob/main/README.md",
      "title": "/blob/main/README.md",
-     "count": 2,
-     "uniques": 2
-    },
-    {
-     "path": "/ianrastall/chessnerd/blob/main/ccc_links.txt",
-     "title": "/blob/main/ccc_links.txt",
      "count": 2,
      "uniques": 2
     },
@@ -8969,6 +9096,12 @@
     {
      "path": "/ianrastall/chessnerd/tree/da31597d25544754e9d84b24c6d9de0944f3c9a1",
      "title": "/tree/da31597d25544754e9d84b24c6d9de0944f3c9a1",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/chessnerd/tree/main/.github",
+     "title": "/tree/main/.github",
      "count": 1,
      "uniques": 1
     }
@@ -9279,6 +9412,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -9581,6 +9718,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -9891,6 +10032,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -10193,6 +10338,10 @@
     "2026-12-04": [
      4,
      4
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -10503,6 +10652,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -10805,6 +10958,10 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -11115,6 +11272,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -11417,6 +11578,10 @@
     "2026-12-04": [
      13,
      11
+    ],
+    "2026-12-05": [
+     13,
+     9
     ]
    },
    "referrers": [],
@@ -11727,6 +11892,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -12029,6 +12198,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     2,
+     2
     ]
    },
    "referrers": [],
@@ -12346,6 +12519,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -12648,6 +12825,10 @@
     "2026-12-04": [
      4,
      3
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -12890,6 +13071,10 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -13124,6 +13309,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     3,
+     3
     ]
    },
    "referrers": [
@@ -13432,6 +13621,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -13666,6 +13859,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -13752,6 +13949,10 @@
     "2026-12-04": [
      5,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -13830,6 +14031,10 @@
     "2026-12-04": [
      99,
      49
+    ],
+    "2026-12-05": [
+     4,
+     4
     ]
    },
    "referrers": [
@@ -14203,6 +14408,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -14501,6 +14710,10 @@
     "2026-12-04": [
      17,
      11
+    ],
+    "2026-12-05": [
+     7,
+     5
     ]
    },
    "referrers": [],
@@ -14703,6 +14916,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -14897,6 +15114,10 @@
     "2026-12-04": [
      3,
      2
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -15207,6 +15428,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -15509,6 +15734,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -15575,6 +15804,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "clones": {
@@ -15633,10 +15866,21 @@
     "2026-12-04": [
      21,
      14
+    ],
+    "2026-12-05": [
+     30,
+     20
     ]
    },
    "referrers": [],
-   "paths": []
+   "paths": [
+    {
+     "path": "/ianrastall/homebase",
+     "title": "Overview",
+     "count": 1,
+     "uniques": 1
+    }
+   ]
   },
   "ianrastall.github.io": {
    "private": false,
@@ -15943,6 +16187,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -16245,6 +16493,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -16418,6 +16670,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -16576,6 +16832,10 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -16642,6 +16902,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -16700,6 +16964,10 @@
     "2026-12-04": [
      59,
      25
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -17010,6 +17278,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -17312,6 +17584,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [
@@ -17541,6 +17817,10 @@
     "2026-12-04": [
      4,
      1
+    ],
+    "2026-12-05": [
+     6,
+     2
     ]
    },
    "clones": {
@@ -17739,9 +18019,23 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 2,
+     "uniques": 1
+    },
+    {
+     "referrer": "DuckDuckGo",
+     "count": 1,
+     "uniques": 1
+    },
     {
      "referrer": "search.brave.com",
      "count": 1,
@@ -17752,8 +18046,26 @@
     {
      "path": "/ianrastall/lichess-local/releases/tag/v0.1.0",
      "title": "/releases/tag/v0.1.0",
+     "count": 4,
+     "uniques": 2
+    },
+    {
+     "path": "/ianrastall/lichess-local",
+     "title": "Overview",
      "count": 3,
      "uniques": 2
+    },
+    {
+     "path": "/ianrastall/lichess-local/blob/main/docs/jupiter-exceptions.md",
+     "title": "/blob/main/docs/jupiter-exceptions.md",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/lichess-local/blob/main/readme.md",
+     "title": "/blob/main/readme.md",
+     "count": 1,
+     "uniques": 1
     },
     {
      "path": "/ianrastall/lichess-local/releases",
@@ -18080,6 +18392,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -18382,14 +18698,13 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     2,
+     2
     ]
    },
    "referrers": [
-    {
-     "referrer": "Google",
-     "count": 1,
-     "uniques": 1
-    },
     {
      "referrer": "github.com",
      "count": 1,
@@ -18400,8 +18715,8 @@
     {
      "path": "/ianrastall/lichess-puzzles",
      "title": "Overview",
-     "count": 10,
-     "uniques": 9
+     "count": 9,
+     "uniques": 8
     },
     {
      "path": "/ianrastall/lichess-puzzles/pulls",
@@ -18716,6 +19031,10 @@
     "2026-12-04": [
      8,
      4
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "clones": {
@@ -19018,6 +19337,10 @@
     "2026-12-04": [
      47,
      32
+    ],
+    "2026-12-05": [
+     6,
+     4
     ]
    },
    "referrers": [
@@ -19041,14 +19364,14 @@
     {
      "path": "/ianrastall/lore",
      "title": "Overview",
-     "count": 38,
-     "uniques": 25
+     "count": 37,
+     "uniques": 24
     },
     {
      "path": "/ianrastall/lore/blob/main/content/celebrities.json",
      "title": "/blob/main/content/celebrities.json",
-     "count": 31,
-     "uniques": 13
+     "count": 30,
+     "uniques": 12
     },
     {
      "path": "/ianrastall/lore/tree/main/content",
@@ -19065,6 +19388,12 @@
     {
      "path": "/ianrastall/lore/blob/main/docs/images/screenshot-einstein-chart.png",
      "title": "/blob/main/docs/images/screenshot-einstein-chart.png",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "path": "/ianrastall/lore/releases/tag/5.2.1",
+     "title": "/releases/tag/5.2.1",
      "count": 2,
      "uniques": 2
     },
@@ -19090,12 +19419,6 @@
      "path": "/ianrastall/lore/tree/main/src/Lore.Core",
      "title": "/tree/main/src/Lore.Core",
      "count": 2,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/lore/blob/main/LICENSE",
-     "title": "/blob/main/LICENSE",
-     "count": 1,
      "uniques": 1
     }
    ]
@@ -19341,6 +19664,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -19577,6 +19904,10 @@
      0
     ],
     "2026-12-04": [
+     1,
+     1
+    ],
+    "2026-12-05": [
      1,
      1
     ]
@@ -19889,6 +20220,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -20191,6 +20526,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [
@@ -20550,6 +20889,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -20852,6 +21195,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -21110,6 +21457,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -21360,6 +21711,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     8,
+     7
     ]
    },
    "referrers": [],
@@ -21613,6 +21968,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -21849,6 +22208,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -22097,6 +22460,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -22333,6 +22700,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -22645,6 +23016,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -22947,61 +23322,29 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
    "paths": [
     {
-     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games/t80/2024-04",
-     "title": "/tree/main/lczero-test-games/t80/2024-04",
-     "count": 22,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games/t80",
-     "title": "/tree/main/lczero-test-games/t80",
-     "count": 8,
-     "uniques": 1
-    },
-    {
      "path": "/ianrastall/misc-chess-projects/tree/main",
      "title": "/tree/main",
-     "count": 5,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games/t80/2024-05",
-     "title": "/tree/main/lczero-test-games/t80/2024-05",
-     "count": 5,
+     "count": 4,
      "uniques": 1
     },
     {
      "path": "/ianrastall/misc-chess-projects",
      "title": "Overview",
-     "count": 3,
-     "uniques": 2
-    },
-    {
-     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games",
-     "title": "/tree/main/lczero-test-games",
-     "count": 3,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games/t80/2022-04",
-     "title": "/tree/main/lczero-test-games/t80/2022-04",
-     "count": 3,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/misc-chess-projects/blob/main/lczero-test-games/t80/2022-04/lc0-t80-artemis-220404.pgn",
-     "title": "/blob/main/lczero-test-games/t80/2022-04/lc0-t80-artemis-220404.pgn",
      "count": 2,
      "uniques": 1
     },
     {
-     "path": "/ianrastall/misc-chess-projects/blob/main/lczero-test-games/t80/2024-05/lc0-t80-artemis-240501.pgn",
-     "title": "/blob/main/lczero-test-games/t80/2024-05/lc0-t80-artemis-240501.pgn",
+     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games/t80",
+     "title": "/tree/main/lczero-test-games/t80",
      "count": 2,
      "uniques": 1
     },
@@ -23009,6 +23352,42 @@
      "path": "/ianrastall/misc-chess-projects/tree/main/processed-ccc",
      "title": "/tree/main/processed-ccc",
      "count": 2,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/blob/main/lczero-test-games/t80/2022-04/lc0-t80-artemis-220404.pgn",
+     "title": "/blob/main/lczero-test-games/t80/2022-04/lc0-t80-artemis-220404.pgn",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/blob/main/processed-ccc/240818-240825-ccc23-rapid-main.pgn",
+     "title": "/blob/main/processed-ccc/240818-240825-ccc23-rapid-main.pgn",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/blob/main/tournaments/1834-06-00-match-de-labournnais-mcdonnell.pgn",
+     "title": "/blob/main/tournaments/1834-06-00-match-de-labournnais-mcdonnell.pgn",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/tree/main/fide-ratings",
+     "title": "/tree/main/fide-ratings",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/tree/main/historical-ratings",
+     "title": "/tree/main/historical-ratings",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/ianrastall/misc-chess-projects/tree/main/lczero-test-games",
+     "title": "/tree/main/lczero-test-games",
+     "count": 1,
      "uniques": 1
     }
    ]
@@ -23318,6 +23697,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -23620,6 +24003,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     3,
+     2
     ]
    },
    "referrers": [],
@@ -23770,6 +24157,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     13,
+     5
     ]
    },
    "clones": {
@@ -23912,15 +24303,37 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
-   "referrers": [],
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 7,
+     "uniques": 4
+    }
+   ],
    "paths": [
     {
      "path": "/ianrastall/offline-maps",
      "title": "Overview",
+     "count": 7,
+     "uniques": 6
+    },
+    {
+     "path": "/ianrastall/offline-maps/releases",
+     "title": "/releases",
+     "count": 6,
+     "uniques": 4
+    },
+    {
+     "path": "/ianrastall/offline-maps/releases/tag/android-v0.12.0",
+     "title": "/releases/tag/android-v0.12.0",
      "count": 3,
-     "uniques": 3
+     "uniques": 2
     },
     {
      "path": "/ianrastall/offline-maps/blob/86b829aec74a63d6d0fb3442a44afd063f5d1acb/assets/notices/THIRD-PARTY-NOTICES.txt",
@@ -24333,6 +24746,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -24461,6 +24878,10 @@
      4
     ],
     "2026-12-04": [
+     3,
+     3
+    ],
+    "2026-12-05": [
      3,
      3
     ]
@@ -24786,6 +25207,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -25088,6 +25513,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -25398,6 +25827,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -25700,17 +26133,14 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
-   "paths": [
-    {
-     "path": "/ianrastall/PgnSort",
-     "title": "Overview",
-     "count": 1,
-     "uniques": 1
-    }
-   ]
+   "paths": []
   },
   "PgnTools": {
    "private": false,
@@ -26017,6 +26447,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -26317,6 +26751,10 @@
      1
     ],
     "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
      0,
      0
     ]
@@ -26660,6 +27098,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -26962,6 +27404,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -27272,6 +27718,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -27574,6 +28024,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -27891,6 +28345,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -28192,6 +28650,10 @@
     ],
     "2026-12-04": [
      2,
+     1
+    ],
+    "2026-12-05": [
+     1,
      1
     ]
    },
@@ -28503,6 +28965,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -28805,6 +29271,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -29122,6 +29592,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -29424,6 +29898,10 @@
     "2026-12-04": [
      1,
      1
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -29727,6 +30205,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -29997,6 +30479,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -30063,6 +30549,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -30121,6 +30611,10 @@
     "2026-12-04": [
      25,
      16
+    ],
+    "2026-12-05": [
+     20,
+     12
     ]
    },
    "referrers": [],
@@ -30431,6 +30925,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -30733,6 +31231,10 @@
     "2026-12-04": [
      2,
      1
+    ],
+    "2026-12-05": [
+     2,
+     2
     ]
    },
    "referrers": [
@@ -30832,6 +31334,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     1,
+     1
     ]
    },
    "clones": {
@@ -30898,15 +31404,31 @@
     "2026-12-04": [
      95,
      52
+    ],
+    "2026-12-05": [
+     28,
+     15
     ]
    },
-   "referrers": [],
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 1,
+     "uniques": 1
+    }
+   ],
    "paths": [
     {
      "path": "/ianrastall/top-headline/actions",
      "title": "/actions",
      "count": 8,
      "uniques": 2
+    },
+    {
+     "path": "/ianrastall/top-headline",
+     "title": "Overview",
+     "count": 1,
+     "uniques": 1
     }
    ]
   },
@@ -31215,6 +31737,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -31517,6 +32043,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     2,
+     2
     ]
    },
    "referrers": [
@@ -31846,6 +32376,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -32148,27 +32682,31 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [
     {
      "referrer": "github.com",
-     "count": 4,
-     "uniques": 3
+     "count": 3,
+     "uniques": 2
     }
    ],
    "paths": [
     {
      "path": "/ianrastall/universal-video-downloader",
      "title": "Overview",
-     "count": 4,
-     "uniques": 3
+     "count": 3,
+     "uniques": 2
     },
     {
      "path": "/ianrastall/universal-video-downloader/releases/tag/v0.3.1",
      "title": "/releases/tag/v0.3.1",
-     "count": 2,
-     "uniques": 2
+     "count": 1,
+     "uniques": 1
     }
    ]
   },
@@ -32433,6 +32971,10 @@
     "2026-12-04": [
      0,
      0
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -32691,6 +33233,10 @@
     "2026-12-04": [
      2,
      2
+    ],
+    "2026-12-05": [
+     0,
+     0
     ]
    },
    "referrers": [],
