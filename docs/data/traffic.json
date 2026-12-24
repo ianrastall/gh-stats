@@ -1,6 +1,6 @@
 {
  "owner": "ianrastall",
- "updated": "2026-12-23T12:21:00.373Z",
+ "updated": "2026-12-24T12:29:46.270Z",
  "repos": {
   "3-0-thursday-archive": {
    "private": false,
@@ -14265,6 +14265,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -14347,6 +14351,10 @@
     "2026-12-22": [
      1,
      1
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -16180,6 +16188,10 @@
     "2026-12-22": [
      23,
      1
+    ],
+    "2026-12-23": [
+     8,
+     2
     ]
    },
    "clones": {
@@ -16486,6 +16498,10 @@
     "2026-12-22": [
      203,
      15
+    ],
+    "2026-12-23": [
+     83,
+     3
     ]
    },
    "referrers": [],
@@ -16493,13 +16509,31 @@
     {
      "path": "/ianrastall/fide-db-archive",
      "title": "Overview",
-     "count": 6,
-     "uniques": 5
+     "count": 7,
+     "uniques": 6
     },
     {
      "path": "/ianrastall/fide-db-archive/tree/main/data",
      "title": "/tree/main/data",
-     "count": 3,
+     "count": 4,
+     "uniques": 3
+    },
+    {
+     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2022.bin",
+     "title": "/blob/main/data/fide-2022.bin",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2023.bin",
+     "title": "/blob/main/data/fide-2023.bin",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2024.bin",
+     "title": "/blob/main/data/fide-2024.bin",
+     "count": 2,
      "uniques": 2
     },
     {
@@ -16529,24 +16563,6 @@
     {
      "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2006.bin",
      "title": "/blob/main/data/fide-2006.bin",
-     "count": 1,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2007.bin",
-     "title": "/blob/main/data/fide-2007.bin",
-     "count": 1,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2008.bin",
-     "title": "/blob/main/data/fide-2008.bin",
-     "count": 1,
-     "uniques": 1
-    },
-    {
-     "path": "/ianrastall/fide-db-archive/blob/main/data/fide-2009.bin",
-     "title": "/blob/main/data/fide-2009.bin",
      "count": 1,
      "uniques": 1
     }
@@ -16861,6 +16877,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -17167,6 +17187,10 @@
     "2026-12-22": [
      3,
      3
+    ],
+    "2026-12-23": [
+     2,
+     2
     ]
    },
    "referrers": [],
@@ -20888,6 +20912,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -20994,6 +21022,10 @@
     "2026-12-22": [
      3,
      2
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "referrers": [
@@ -27391,6 +27423,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -27713,6 +27749,10 @@
     "2026-12-22": [
      2,
      2
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "referrers": [],
@@ -32930,6 +32970,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -33304,6 +33348,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     1,
+     1
     ]
    },
    "referrers": [],
@@ -38455,6 +38503,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    },
    "clones": {
@@ -38797,6 +38849,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     1,
+     1
     ]
    },
    "referrers": [
